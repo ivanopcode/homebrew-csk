@@ -3,8 +3,8 @@ class Cocoaskills < Formula
 
   desc "Local skill manager for AI agent skills"
   homepage "https://github.com/ivanopcode/cocoaskills"
-  url "https://github.com/ivanopcode/cocoaskills/releases/download/v0.24.1/cocoaskills-0.24.1.tar.gz"
-  sha256 "62db8446aade390bdb7cddae61cd9a2051be86a87c5a8f6e8feedc560c019401"
+  url "https://github.com/ivanopcode/cocoaskills/releases/download/v0.25.0/cocoaskills-0.25.0.tar.gz"
+  sha256 "4ebd2ef1b3605be353a2e4057ece249b7016d14e2132bcd2ab1a77f6c52c4b72"
   license "Apache-2.0"
 
   depends_on "python@3.13"
